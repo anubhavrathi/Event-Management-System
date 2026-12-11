@@ -1,4 +1,4 @@
-# 🎟️ Event Ticket Booking System
+d# 🎟️ Event Ticket Booking System
 
 A full-stack Event Ticket Booking System that allows users to view event seat availability, select seats, and book tickets through an interactive web interface. The application uses React for the frontend, Node.js and Express for the backend, and SQLite for database management.
 
